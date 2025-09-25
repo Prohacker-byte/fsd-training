@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Bookstore</title>
+</head>
+<body>
+
+<frameset rows="100,*" cols="*" frameborder="1">
+    <!-- Top frame: Logo and Links to other pages -->
+    <frame src="top_frame.html" name="top_frame" scrolling="no">
+
+    <!-- Main content frame with three columns -->
+    <frameset cols="20%,60%,20%" frameborder="1">
+        <!-- Left frame: Links to different categories -->
+        <frame src="left_frame.html" name="left_frame" scrolling="auto">
+
+        <!-- Right frame: Displaying the selected category's catalogue -->
+        <frame src="home_page.html" name="right_frame" scrolling="auto">
+
+        <!-- Rightmost frame: Cart page -->
+        <frame src="cart_page.html" name="cart_frame" scrolling="auto">
+    </frameset>
+</frameset>
+
+</body>
+</html>
